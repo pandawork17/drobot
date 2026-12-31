@@ -1,0 +1,24 @@
+## Title : Lab1_loop10_1
+## Time : 2026-12-31 14:32:08
+
+set_singular_handling(DR_AVOID)
+set_velj(60.0)
+set_accj(100.0)
+set_velx(250.0, 80.625, DR_OFF)
+set_accx(1000.0, 322.5)
+gLoop143208706 = 0
+while gLoop143208706 < 1:
+    # MoveJNode
+    movej(posj(0.00, 0.00, 89.99, 0.00, 90.00, 0.00), radius=0.00, ra=DR_MV_RA_DUPLICATE)
+    # RepeatNode
+    for loop10 in range(0, 10, 1):
+        movel(posx(419.89, -230.45, 68.38, 153.50, -179.44, 153.64), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        movel(posx(419.89, -230.45, 18.38, 153.50, -179.44, 153.64), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        movel(posx(419.89, -230.45, 68.38, 153.50, -179.44, 153.64), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        movel(posx(424.94, 216.98, 68.38, 113.25, -179.85, 113.08), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        movel(posx(424.94, 216.98, 18.38, 113.25, -179.85, 113.08), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        movel(posx(424.94, 216.98, 68.38, 113.25, -179.85, 113.08), radius=0.00, ref=0, mod=DR_MV_MOD_ABS, ra=DR_MV_RA_DUPLICATE, app_type=DR_MV_APP_NONE)
+        
+    # MoveJNode
+    movej(posj(0.00, 0.00, 89.99, 0.00, 90.00, 0.00), radius=0.00, ra=DR_MV_RA_DUPLICATE)
+    gLoop143208706 = gLoop143208706 + 1
